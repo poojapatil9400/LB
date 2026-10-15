@@ -1,0 +1,56 @@
+/*
+    step1:   Understad the problem statement
+    step2:   Write the algorithm 
+    step3:   Decide the programming language
+    step4:   Write the program
+    step5:   Test the program
+
+*/
+////////////////////////////////////////////////////////////////////
+//
+// step1: Understand the problem statement 
+//        User is going to enter any 2 integers 
+//        and we have to perform the addtion 
+//
+////////////////////////////////////////////////////////////////////
+
+////////////////////////////////////////////////////////////////////
+//
+// step2: Write the algorithm 
+/*
+    START
+        Accept first number as NO1
+        Accept second number as NO2
+        Create the variable as Ans to store the result
+        Perform the addition and store into Ans
+        Display the result from Ans
+    END
+*/
+//
+////////////////////////////////////////////////////////////////////
+
+////////////////////////////////////////////////////////////////////
+//
+// step3: Decide the programming language
+//        we select C programming
+//
+////////////////////////////////////////////////////////////////////
+
+////////////////////////////////////////////////////////////////////
+//
+//step4: Write the program 
+//
+////////////////////////////////////////////////////////////////////
+
+#include<stdio.h>
+int main()
+{
+    int i = 10, j =11 , k = 0;
+
+    k = i +j;       //Business logic
+
+    printf("%d\n",k);
+    return 0;
+
+}
+
