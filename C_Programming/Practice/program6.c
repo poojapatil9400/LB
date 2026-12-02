@@ -63,7 +63,4 @@ int main()
 
     printf(" Addition is : %d\n",iResult);
     return 0;
-
-}
-
-
+    

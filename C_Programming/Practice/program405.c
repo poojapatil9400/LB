@@ -1,0 +1,48 @@
+//Reverse string
+#include<stdio.h>
+#include<stdlib.h>
+
+
+void strrevx(char *str)
+{
+    int iLength=0;
+    int icnt=0;
+    char *start = str;
+    char *end = NULL;
+    char temp = '\0';
+    
+    while(*str != '\0') 
+    {
+        iLength++;
+        str++;
+    }
+str--;
+end = str;
+
+while(start<end)
+{
+    temp= *start;
+    *start=*end;
+    *end=temp;
+
+    start++;
+    end--;
+}
+
+}
+
+
+int main()
+{
+    char Arr[50] = {'\0'};
+
+    printf("Enter a string:\n");
+    scanf("%[^'\n']s",Arr);
+
+    strrevx(Arr);
+    printf("Reverse string is %s\n", Arr);
+
+  // ReverseDisplay(Arr);
+
+    return EXIT_SUCCESS;
+}

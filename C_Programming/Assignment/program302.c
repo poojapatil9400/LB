@@ -1,0 +1,58 @@
+#include<stdio.h>
+#include<stdlib.h>
+
+int FirstOcc(int Arr[], int iLength, int iNo)
+{
+    int icnt =0;
+    
+  
+    for(icnt =0;icnt <iLength;icnt++)
+    {
+        if(Arr[icnt]== iNo)
+        {
+          return icnt;
+        }
+      
+    }
+    return -1;
+}
+int main()
+{
+    int iSize =0;
+    int iRet =0;
+    int iValue=0;
+    int icnt =0;
+    int *p =NULL;
+    printf("Enter the numbers");
+    scanf("%d", &iSize);
+    
+    p= (int*)malloc( iSize * sizeof (int));
+    if(p==NULL)
+    {
+            printf("unable to allocate memory");
+            return -1;
+    }
+
+    printf("Enter the elements");
+    for(icnt=0;icnt<iSize;icnt++)
+    {
+        scanf("%d",&p[icnt]);
+    }
+
+    printf("Enter the Element you want index");
+    scanf("%d", &iValue);
+
+   iRet= FirstOcc(p,iSize,iValue);
+   if(iRet ==-1)
+   {
+    printf("there is no such element");
+   }
+   else
+   {
+    printf("first occurance of number is %d",iRet);
+   }
+    
+    free(p);
+    return 0;
+
+}
