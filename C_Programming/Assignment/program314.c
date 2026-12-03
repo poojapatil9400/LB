@@ -6,15 +6,18 @@ void Digits(int Arr[], int iLength)
     for(icnt=0;icnt<iLength;icnt++)
     {
          int iNo = Arr[icnt];
-         int digit =0;
-        while(iNo!=0){
-            digit++;
+         int idigit =0;
+         int icount =0;
+        while(iNo!=0)
+        {
+            
+            idigit = iNo%10;
+            icount++;
             iNo = iNo/10;
-
 
         }
      //printf("Number = %d, Digit = %d\n", Arr[icnt], digit);
-        if (digit==3)
+        if (icount==3)
         {
             printf(" %d\n ",Arr[icnt]);
         }
@@ -44,9 +47,6 @@ int main()
     }
 
     Digits(p, iSize);
-   
-   
-   
     free(p);
 
 }
